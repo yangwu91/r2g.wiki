@@ -1,4 +1,4 @@
-# Reads to Genes (r2g)
+## Introduction
 
 <div align=center><img src="https://raw.githubusercontent.com/yangwu91/r2g/master/images/banner.png" alt="banner"/></div>
 
